@@ -65,3 +65,11 @@ When adding content or sandbox examples:
 - keep IDs unique and descriptive
 - ensure new sandbox starters work with the current `buildSrcdoc` logic
 - maintain compatibility with the app's localStorage-based persistence model
+
+## Homelab deployment context
+
+Draftbench is a static frontend with no application backend. Its homelab static copy is served from the shared Pages host at `https://pages.ikoyski.top/draftbench/`.
+
+Private deployment owner: `ikoyski/myhomelab`, `pve/prod-pve/` and the host-local `pages/draftbench/` directory.
+
+This repository owns application source and tests. The private homelab repository owns the deployment definition, host assignment, mounts, ingress and operational status. Read `ikoyski/myhomelab/docs/agent-start-here.md` and `docs/repository-catalog.md` there before changing deployment behavior. If the private repository is unavailable, do not guess internal hostnames, addresses, ports, mount paths, secrets or live health. Keep private homelab configuration, credentials, host allowlists, certificates and tunnel tokens out of this repository.

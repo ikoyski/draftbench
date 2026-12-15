@@ -64,3 +64,7 @@ python3 -m http.server 8000
 - When changing content, keep lesson flow and quiz structure consistent with the current app design
 - Treat the localStorage-based persistence and sandbox behavior as part of the product’s expected behavior, not as incidental implementation details
 - When modifying or adding content, verify that it still works within the `iframe`-based preview flow and route-driven render model
+
+## Homelab deployment context
+
+Before changing hosting, deployment, ingress or monitoring, read the private `ikoyski/myhomelab` repository's `docs/agent-start-here.md` and `docs/repository-catalog.md`, then inspect the corresponding guest deployment files and live host. This repository owns application code, not the complete homelab runtime definition. Do not infer private host details or claim live health from source/CI alone. Keep private deployment data and credentials out of this repository.
